@@ -6,7 +6,8 @@ export const GET: APIRoute = async (context) => {
 
   return new Response(JSON.stringify(feed), {
     headers: {
-      'Cache-Control': 'public, max-age=3600',
+      'Access-Control-Allow-Origin': '*',
+      'Cache-Control': 'public, max-age=60',
       'Content-Type': 'application/feed+json; charset=utf-8',
     },
   })
